@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Image Slider</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="page-wrapper">
+    <h1 class="page-title">VISUAL<span>FLOW</span></h1>
+    <p class="page-subtitle">A journey through moments</p>
+
+ 
+    <div class="slider-container" id="sliderContainer">
+
+  
+      <div class="slides-track" id="slidesTrack"></div>
+
+
+      <button class="nav-btn prev-btn" id="prevBtn" aria-label="Previous Slide">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <polyline points="15 18 9 12 15 6"></polyline>
+        </svg>
+      </button>
+      <button class="nav-btn next-btn" id="nextBtn" aria-label="Next Slide">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <polyline points="9 18 15 12 9 6"></polyline>
+        </svg>
+      </button>
+
+
+      <div class="slide-caption" id="slideCaption">
+        <span class="caption-index" id="captionIndex"></span>
+        <h2 class="caption-title" id="captionTitle"></h2>
+        <p class="caption-text" id="captionText"></p>
+      </div>
+
+
+      <div class="progress-bar" id="progressBar"></div>
+
+    </div>
+
+
+    <div class="dots-wrapper" id="dotsWrapper"></div>
+
+  </div>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
